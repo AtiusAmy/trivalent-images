@@ -16,6 +16,7 @@ modules:
         - https://packages.freedom.press/yum-tools-prod/dangerzone/dangerzone.repo
       copr:
         - secureblue/run0edit
+        - mystro256/rocm-hip
     install:
       install-weak-deps: false
       packages:

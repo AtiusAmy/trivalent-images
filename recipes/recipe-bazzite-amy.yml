@@ -21,7 +21,7 @@ modules:
       packages:
         - run0edit
         - osbuild-selinux
-        - dangerzone
+        #- dangerzone
         - hardinfo2
         - gparted
         - gnome-shell-extension-pop-shell
